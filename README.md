@@ -4,7 +4,7 @@ This is a Python 0.9 packager.
 
 Usage:
 
-pyinstaller09 [--python <path to python>] <script.py>
+pyinstaller09 [--python \<path to python\>] <script.py>
 
 ## Building from source
 
